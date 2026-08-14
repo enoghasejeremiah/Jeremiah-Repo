@@ -12,10 +12,10 @@ git config --global user.name "Jeremiah Enoghase"
  ```bash  
  git config --global user.email "enoghasejeremiah@gmail.com)  
  ```  
- -Note to kindly use your name and email.      
+ .Note to kindly use your name and email.      
 ---   
 ## Create a directory using the command
--mkdir directory name. for example  
+mkdir directory name. for example  
 ```bash  
 mkdir revision
 ```  
